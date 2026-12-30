@@ -1,6 +1,6 @@
 # 🏬 Retail Sales Dashboard
 
-End-to-end retail analytics pipeline yang berjalan di Docker.
+An end-to-end retail analytics pipeline running in Docker.
 
 ## 🛠️ Tech Stack
 
@@ -42,23 +42,27 @@ Streamlit Dashboard (Visualization)
 ```bash
 git clone https://github.com/USERNAME/retail-sales-dashboard.git
 cd retail-sales-dashboard
+```
 
-2. Tambahkan dataset
+### 2. Add the dataset
 
-Taruh file CSV ke:
+Place the CSV file at:
 
-data/walmart.csv
+`data/walmart.csv`
 
-3. Jalankan
+### 3. Run
 
+```bash
 docker compose up --build
+```
 
-4. Buka browser
+### 4. Open in your browser
 
-http://localhost:8501
+`http://localhost:8501`
 
-Project Structure
+## Project Structure
 
+```
 retail-sales-dashboard/
 │
 ├── docker-compose.yml
@@ -76,12 +80,12 @@ retail-sales-dashboard/
 └── dashboard/
     ├── Dockerfile
     └── app.py
-    
-🤖 Automated Insights
-Dashboard secara otomatis menghasilkan insight seperti:
+```
 
-Holiday impact terhadap sales
-Top performing store
-Trend 4 minggu terakhir
-Korelasi sales dengan faktor ekonomi
+## 🤖 Automated Insights
+The dashboard automatically generates insights such as:
 
+- Holiday impact on sales
+- Top performing store
+- 4-week trend
+- Correlation between sales and economic factors
